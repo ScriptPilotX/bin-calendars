@@ -1187,4 +1187,18 @@ SUMMARY:Food Box
 DESCRIPTION:BA collection: FOOD BOX (FOOD3 Thu) - projected from collection
   pattern
 END:VEVENT
+BEGIN:VEVENT
+UID:0eecd6dd6d18b1f752903f10eafc4ef524da4392c249090d3e8b82ab9eecff3c@bin-ca
+ lendars.local
+DTSTAMP:20271220T000000Z
+DTSTART;VALUE=DATE:20271220
+SUMMARY:Blue Recycling Wheelie Bin
+DESCRIPTION:BA collection: BLUE RECYCLING WHEELIE BIN (REC5 ThuFort2) - pro
+ jected from collection pattern
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20271219T180000Z
+DESCRIPTION:Put bins out tomorrow: Blue Recycling Wheelie Bin
+END:VALARM
+END:VEVENT
 END:VCALENDAR
