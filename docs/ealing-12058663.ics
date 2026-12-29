@@ -1203,4 +1203,27 @@ SUMMARY:Food Box
 DESCRIPTION:Ealing Home collection: FOOD BOX (FOOD4 Mon) - projected from c
  ollection pattern
 END:VEVENT
+BEGIN:VEVENT
+UID:570fb7cffb3283880a5490868f963ae16fc7d640d9bc3040150ec726dc90a3e4@bin-ca
+ lendars.local
+DTSTAMP:20271229T000000Z
+DTSTART;VALUE=DATE:20271229
+SUMMARY:Blue Recycling Wheelie Bin
+DESCRIPTION:Ealing Home collection: BLUE RECYCLING WHEELIE BIN (NMIXED2 Mon
+ Fort2) - projected from collection pattern
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;VALUE=DATE-TIME:20271228T180000Z
+DESCRIPTION:Put bins out tomorrow: Blue Recycling Wheelie Bin
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:84ae58e712c5c619e94df261f35f4255f47b73d382a6accb14eef7ef8a6c7f10@bin-ca
+ lendars.local
+DTSTAMP:20271229T000000Z
+DTSTART;VALUE=DATE:20271229
+SUMMARY:Food Box
+DESCRIPTION:Ealing Home collection: FOOD BOX (FOOD4 Mon) - projected from c
+ ollection pattern
+END:VEVENT
 END:VCALENDAR
